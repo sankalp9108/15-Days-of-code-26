@@ -144,29 +144,26 @@ This repository is for the **15 Days of Code Challenge** organized by **Vision C
 
 
 
+## Phase 3
 
-## phase 3 
-day 1 8 dec 
-- learn merge sort
-- learn quick sort
+## DAY-1 (8 Dec)
+- learn merge sort and quick sort
 
-- day 2 10 dec
-- yesterday go outside
+## DAY-2 (10 Dec)
+- went outside yesterday
 - revise backend
-- learn http , life cycle
+- learn HTTP and its lifecycle
 
-- day 3 11 dec
-- some research about event website of vision cse
-- and learn routing
+## DAY-3 (11 Dec)
+- research about the Vision CSE event website
+- learn routing
 
-- day 4 12 dec
-- learn advanced auth and authorization
+## DAY-4 (12 Dec)
+- learn advanced authentication and authorization
 
+## DAY-5 (13 Dec)
+- learn validation, transformation, and middleware
+- learn backend architecture
 
-day 5 13 dec 
-- learn validation , transformation , middleware 
-- archetecture of backend
-
-
-day 6 
-- api design 
+## DAY-6 (14 Dec)
+- learn API design
