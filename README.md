@@ -141,3 +141,32 @@ This repository is for the **15 Days of Code Challenge** organized by **Vision C
 ## DAY-  7  
 - work on project (backend)       
 - watch problems video of love babber[link](https://youtu.be/KdePjukNs98?si=eu-Z8e6HrnGEhA1A)
+
+
+
+
+## phase 3 
+day 1 8 dec 
+- learn merge sort
+- learn quick sort
+
+- day 2 10 dec
+- yesterday go outside
+- revise backend
+- learn http , life cycle
+
+- day 3 11 dec
+- some research about event website of vision cse
+- and learn routing
+
+- day 4 12 dec
+- learn advanced auth and authorization
+
+
+day 5 13 dec 
+- learn validation , transformation , middleware 
+- archetecture of backend
+
+
+day 6 
+- api design 
